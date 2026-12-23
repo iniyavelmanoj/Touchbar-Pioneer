@@ -1,0 +1,6 @@
+.DS_Store
+DeckBar/deckbar
+DeckBar/deckbar.new
+DeckBar/*.bin
+DeckBar/*.app/
+DeckBar/*.png
