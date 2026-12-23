@@ -27,3 +27,7 @@ To run only the Touch Bar display, use `./start.sh` and `./stop.sh`. Adjust the 
 - The display uses private macOS Touch Bar APIs, so a macOS update could break it.
 - The spectrum and wave are animations and do not react to the audio.
 - Not affiliated with or endorsed by Pioneer.
+
+## License
+
+[MIT](LICENSE)
